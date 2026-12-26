@@ -33,10 +33,12 @@ The interactive NHS Trust Performance Dashboard provides five main visualisation
 - Annual A&E attendances.
 - Emergency admissions by Trust type.
 - Emergency admissions by NHS Trust.
+
 The dashboard incorporates interactive slicers and a timeline, allowing users to filter and explore data by:
 - Region
 - NHS Trust name
 - Trust type
 - Year
 - Month
+
 The project demonstrates skills in healthcare data analysis, performance monitoring, business intelligence, interactive dashboard development and data-driven decision support.
