@@ -40,5 +40,3 @@ The dashboard incorporates interactive slicers and a timeline, allowing users to
 - Trust type
 - Year
 - Month
-
-The project demonstrates skills in healthcare data analysis, performance monitoring, business intelligence, interactive dashboard development and data-driven decision support.
