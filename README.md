@@ -40,3 +40,39 @@ The dashboard incorporates interactive slicers and a timeline, allowing users to
 - Trust type
 - Year
 - Month
+
+# Project 2
+
+**Title:** Employee Data Analysis and Workforce Insights Using SQL Server
+
+**SQL Code:** [SQL Codes : DML](https://github.com/sinolak/sinolak.github.io/blob/main/employee_analysis.sql)
+
+**SQL Skills Used:**
+- Data retrieval: SELECT, FROM, DISTINCT
+- Data filtering: WHERE, BETWEEN, LIKE, NOT IN
+- Aggregate functions: COUNT(), MIN(), MAX()
+- Data grouping and sorting: GROUP BY, ORDER BY
+- String manipulation: UPPER(), SUBSTRING(), CONCAT(), CHARINDEX()
+- Logical operators: AND, <>
+- Subqueries: EXISTS and correlated subqueries
+- Data transformation: Column aliases (AS)
+- Table creation and data copying: SELECT INTO
+- Record ranking and limiting: TOP
+- Date-based filtering and null-value handling
+  
+**Project Description:**
+This project demonstrates the application of Structured Query Language (SQL) to employee data analysis and workforce reporting using Microsoft SQL Server. The analysis uses two relational tables containing employee personal information, departmental assignments, job positions, salaries and employment dates.
+Through 20 practical SQL exercises, the project explores various business-related scenarios, including:
+- Employee demographics and departmental distribution.
+- Salary analysis and salary range identification.
+- Identification of employees holding managerial positions.
+- Departmental headcount analysis.
+- Employee records filtering based on multiple conditions.
+- Employee information extraction and transformation.
+- Data retrieval across related database tables.
+- Data preparation for workforce reporting and decision-making.
+The project demonstrates practical skills in relational databases, data manipulation, problem-solving, exploratory data analysis and business intelligence.
+
+**Technology used:**
+- Microsoft SQL Server
+- Transact-SQL (T-SQL)
